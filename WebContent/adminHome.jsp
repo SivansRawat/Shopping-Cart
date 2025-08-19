@@ -16,7 +16,7 @@
 <script
 	src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
 </head>
-<body style="background-color: #E6F9E6;">
+<body style="background-color: #c27b2f;">
 	<%
 	/* Checking the user credentials */
 	String userType = (String) session.getAttribute("usertype");
@@ -30,7 +30,7 @@
 	}
 
 	else if (userName == null || password == null) {
-
+[]
 		response.sendRedirect("login.jsp?message=Session Expired, Login Again!!");
 
 	}
